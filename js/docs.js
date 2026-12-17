@@ -30,7 +30,7 @@
     }
   ];
   MV.extensionsNote =
-    'Aucune instance WordPress/WooCommerce ni Shopify n’était disponible : ces deux extensions n’ont pas été installées. Leurs fonctions sont reproduites dans une simulation locale, ce qui ne prouve pas leur installation réelle.';
+    'Aucun CMS n’ayant été fourni par la Rocket School, ces deux extensions n’ont pas été installées. Leurs fonctions sont reproduites dans la simulation, ce qui ne prouve pas leur installation réelle.';
 
   MV.note = {
     to: 'Camille Roussel, fondatrice de Maison Verdelune',
@@ -49,7 +49,7 @@
   };
 
   MV.limits = [
-    ['Pas de CMS réel', 'Aucune instance Shopify ni WordPress/WooCommerce n’était disponible. La boutique est une simulation HTML/CSS/JS qui reproduit catalogue, collections, panier, promo, livraison et commande. Aucune capture n’est celle d’un vrai CMS ; le « lien de la boutique » pointe vers cette simulation hébergée gratuitement sur GitHub Pages (page non indexée).'],
+    ['Pas de CMS réel', 'La Rocket School n’a fourni aucun CMS (Shopify ou WordPress/WooCommerce) pour cette épreuve. Faute d’environnement, j’ai tout réalisé de zéro : la boutique est une simulation développée en HTML/CSS/JS (avec l’aide de l’IA déclarée en section 6) qui reproduit catalogue, collections, panier, promo, livraison et commande. Aucune capture n’est celle d’un vrai CMS ; le « lien de la boutique » pointe vers cette simulation hébergée gratuitement sur GitHub Pages (page non indexée).'],
     ['Paiements simulés', 'Carte bancaire et PayPal sont simulés (carte de test 4242…, validation PayPal fictive). Aucune passerelle, clé de test ou webhook n’est configuré : la configuration réelle du mode test reste à vérifier dans le CMS.'],
     ['Confirmation e-mail simulée', 'L’e-mail de confirmation s’affiche à l’écran ; aucun message n’est envoyé et la délivrabilité n’est pas testée.'],
     ['Données locales', 'Panier, commandes et stocks sont enregistrés dans le navigateur (localStorage). Ils disparaissent si le cache est vidé et ne se partagent pas entre appareils. La « première commande » est contrôlée par e-mail, localement.'],
