@@ -10,9 +10,9 @@
       name: 'Yoast SEO (version gratuite)',
       sim: 'Module « SEO » de la console (onglet SEO) : mêmes champs et aperçu Google.',
       lines: [
-        ['Utilité', 'centralise, pour chaque produit et chaque collection, le mot-clé principal, le titre SEO, la méta-description, l’URL et un aperçu Google, avec contrôle des longueurs.'],
-        ['Bénéfice', 'des fiches mieux présentées dans les résultats de recherche sur des requêtes comme « bougie parfumée écoresponsable », sans toucher au code.'],
-        ['Coût / limites', 'version gratuite, aucun abonnement souscrit ; les options avancées (plusieurs mots-clés par page, redirections, suggestions de liens internes) relèvent de l’offre payante, à vérifier sur la page officielle lors de l’installation.']
+        ['Utilité', 'réunit le mot-clé, le titre SEO, la méta-description et l’URL de chaque page, avec aperçu Google.'],
+        ['Bénéfice', 'des fiches mieux présentées sur des requêtes comme « bougie parfumée écoresponsable ».'],
+        ['Coût / limites', 'version gratuite, aucun abonnement souscrit ; redirections et multi-mots-clés payants (à vérifier).']
       ],
       check: 'Vérification prévue en réel : ouvrir une fiche produit, contrôler les champs SEO, le sitemap XML et le code source (balises title et meta description).'
     },
@@ -22,9 +22,9 @@
       name: 'Complianz (version gratuite)',
       sim: 'Bandeau de consentement fonctionnel de la boutique (refuser, accepter, personnaliser) et onglet Extensions de la console.',
       lines: [
-        ['Utilité', 'affiche un bandeau qui bloque la mesure d’audience et le marketing tant que le visiteur ne les accepte pas, avec un lien permanent « Gérer mes cookies ».'],
-        ['Bénéfice', 'limite le risque de traceurs déposés sans accord et rassure Léa sur ses données, tout en mesurant la conversion mobile des visiteurs qui acceptent.'],
-        ['Coût / limites', 'version gratuite, aucun abonnement souscrit ; les fonctions avancées (plusieurs régions, journal détaillé, documents légaux générés) sont probablement payantes, à vérifier. Une extension ne garantit pas la conformité : scan des cookies et validation juridique restent nécessaires.']
+        ['Utilité', 'bandeau qui bloque mesure d’audience et marketing sans accord, avec lien « Gérer mes cookies ».'],
+        ['Bénéfice', 'moins de traceurs déposés sans consentement et plus de confiance pour Léa.'],
+        ['Coût / limites', 'version gratuite, aucun abonnement souscrit ; options avancées probablement payantes ; ne garantit pas la conformité.']
       ],
       check: 'Vérification prévue en réel : navigation privée, refus du bandeau, puis contrôle dans les outils du navigateur (onglet Application > Cookies) qu’aucun cookie de mesure n’est déposé avant accord.'
     }
