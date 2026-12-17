@@ -49,7 +49,7 @@
   };
 
   MV.limits = [
-    ['Pas de CMS réel', 'Aucune instance Shopify ni WordPress/WooCommerce n’était disponible. La boutique est une simulation HTML/CSS/JS qui reproduit catalogue, collections, panier, promo, livraison et commande. Aucune capture n’est celle d’un vrai CMS ; le « lien de la boutique » est un fichier local.'],
+    ['Pas de CMS réel', 'Aucune instance Shopify ni WordPress/WooCommerce n’était disponible. La boutique est une simulation HTML/CSS/JS qui reproduit catalogue, collections, panier, promo, livraison et commande. Aucune capture n’est celle d’un vrai CMS ; le « lien de la boutique » pointe vers cette simulation hébergée gratuitement sur GitHub Pages (page non indexée).'],
     ['Paiements simulés', 'Carte bancaire et PayPal sont simulés (carte de test 4242…, validation PayPal fictive). Aucune passerelle, clé de test ou webhook n’est configuré : la configuration réelle du mode test reste à vérifier dans le CMS.'],
     ['Confirmation e-mail simulée', 'L’e-mail de confirmation s’affiche à l’écran ; aucun message n’est envoyé et la délivrabilité n’est pas testée.'],
     ['Données locales', 'Panier, commandes et stocks sont enregistrés dans le navigateur (localStorage). Ils disparaissent si le cache est vidé et ne se partagent pas entre appareils. La « première commande » est contrôlée par e-mail, localement.'],
