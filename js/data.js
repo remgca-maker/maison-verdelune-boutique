@@ -47,10 +47,10 @@
       name: 'Bougie « Cèdre & Figuier »',
       type: 'Bougie',
       art: 'candle',
-      short: 'Bougie parfumée aux notes boisées de cèdre et à la note verte du figuier.',
+      short: 'Cèdre boisé, figuier vert : une bougie parfumée pour la pièce où vous vivez.',
       description:
-        '<p>Le cèdre pose un décor chaleureux, le figuier apporte une note verte et douce. Deux formats : 180 g pour un bureau ou une salle de bain, 300 g pour une pièce de vie.</p>' +
-        '<p>Conseil d’usage : à la première utilisation, laissez fondre toute la surface de cire (environ 2 h) et gardez la mèche à 5 mm.</p>',
+        '<p>Le cèdre apporte la chaleur du bois, le figuier une touche verte et douce. Choisissez 180 g pour un bureau ou une salle de bain, 300 g pour le salon.</p>' +
+        '<p>Au premier allumage, laissez fondre toute la surface de cire (environ 2 h). Gardez la mèche à 5 mm.</p>',
       composition: 'Cire végétale, mèche en coton, parfum (cèdre, figuier).',
       compositionNote: 'Composition d’exemple fictive, à confirmer avec le fournisseur avant mise en ligne réelle.',
       variants: [
@@ -74,8 +74,8 @@
       art: 'bottle',
       short: 'Nettoyant écoresponsable pour plans de travail, éviers et surfaces lavables.',
       description:
-        '<p>Un seul flacon pour la cuisine, la salle de bain et les surfaces lavables du quotidien.</p>' +
-        '<p>Mode d’emploi : pulvérisez, laissez agir 30 secondes, essuyez. Faites un essai sur une petite zone avant la première utilisation.</p>',
+        '<p>Un seul flacon pour la cuisine, la salle de bain et toutes les surfaces lavables.</p>' +
+        '<p>Pulvérisez, laissez agir 30 secondes, essuyez. Avant le premier usage, testez sur une petite zone.</p>',
       composition: 'Eau, tensioactifs d’origine végétale, vinaigre blanc, parfum.',
       compositionNote: 'Composition d’exemple fictive, à confirmer avec le fournisseur avant mise en ligne réelle.',
       variants: [{ id: 'nettoyant-500', label: '500 ml', sku: 'MV-NET-500', price: 990, stock: 60, weight: 0.6 }],
@@ -96,7 +96,7 @@
       art: 'refill',
       short: 'Recharge d’un litre pour remplir deux fois le flacon de 500 ml.',
       description:
-        '<p>La recharge contient la même formule que le nettoyant 500 ml. Un litre remplit deux flacons : vous gardez le pulvérisateur, vous rachetez seulement le contenu.</p>',
+        '<p>Même formule que le nettoyant 500 ml. Un litre remplit deux flacons : vous gardez le pulvérisateur et ne rachetez que le contenu.</p>',
       composition: 'Même formule que le nettoyant multi-surfaces 500 ml.',
       compositionNote: 'Composition d’exemple fictive, à confirmer avec le fournisseur avant mise en ligne réelle.',
       variants: [{ id: 'recharge-1l', label: '1 L', sku: 'MV-REC-1L', price: 650, stock: 80, weight: 1.1 }],
@@ -117,7 +117,7 @@
       art: 'box',
       short: 'Une bougie Cèdre & Figuier 300 g et un nettoyant multi-surfaces 500 ml.',
       description:
-        '<p>Le coffret réunit une bougie pour l’ambiance et un nettoyant pour la maison. Il se glisse tel quel dans un cadeau d’emménagement.</p>',
+        '<p>Une bougie pour l’ambiance, un nettoyant pour la maison. Le coffret est prêt à offrir, par exemple pour un emménagement.</p>',
       composition: 'Voir le contenu du coffret ci-dessous : chaque produit garde sa propre composition.',
       compositionNote: '',
       bundle: [
@@ -142,7 +142,7 @@
       id: 'bougies',
       slug: 'bougies',
       title: 'Bougies',
-      intro: 'Des bougies parfumées avec composition, formats et poids indiqués.',
+      intro: 'Cèdre & Figuier en 180 g et 300 g, avec la composition sur la fiche.',
       auto: true,
       match: 'any',
       conditions: [{ field: 'type', op: 'equals', value: 'Bougie' }],
@@ -183,7 +183,7 @@
       id: 'coffrets',
       slug: 'coffrets',
       title: 'Coffrets',
-      intro: 'Collection facultative : des produits associés, prêts à offrir.',
+      intro: 'Une bougie et un nettoyant réunis, prêts à offrir.',
       optional: true,
       auto: true,
       match: 'any',
@@ -202,7 +202,7 @@
       id: 'tous',
       slug: 'tous',
       title: 'Toute la boutique',
-      intro: 'Les quatre références Maison Verdelune.',
+      intro: 'Bougie, nettoyant, recharge et coffret.',
       auto: true,
       builtin: true,
       match: 'any',
@@ -212,7 +212,7 @@
       seo: {
         keyword: 'boutique écoresponsable',
         title: 'Boutique écoresponsable, bougies et entretien | Verdelune',
-        meta: 'Bougie, nettoyant, recharge et coffret : les quatre références de Maison Verdelune, atelier lyonnais.',
+        meta: 'Bougie, nettoyant, recharge et coffret : les quatre produits de Maison Verdelune, atelier lyonnais.',
         slug: 'tous',
         alt: 'Sélection de produits Maison Verdelune'
       }
@@ -239,8 +239,8 @@
       seoTitle: 'Notre histoire | Maison Verdelune, atelier lyonnais',
       seoMeta: 'Maison Verdelune est une marque lyonnaise de bougies parfumées et de produits d’entretien écoresponsables, fondée par Camille Roussel.',
       html:
-        '<p class="lead">Maison Verdelune est née à Lyon, sur les marchés locaux et par messages Instagram.</p>' +
-        '<p>Camille Roussel, fondatrice, y vend des bougies parfumées et des produits d’entretien écoresponsables. Les clients posaient toujours les mêmes questions : qu’y a-t-il dedans, combien coûte la livraison, que se passe-t-il si le produit ne convient pas ? La boutique en ligne répond à ces questions avant la commande.</p>' +
+        '<p class="lead">Maison Verdelune est née à Lyon, sur les marchés et sur Instagram.</p>' +
+        '<p>Camille Roussel, fondatrice, y vend des bougies parfumées et des produits d’entretien écoresponsables. Les clients posaient toujours les mêmes questions : qu’y a-t-il dedans, combien coûte la livraison, que faire si le produit ne convient pas ? La boutique répond à ces trois questions avant la commande.</p>' +
         '<h2>Ce que vous trouvez sur chaque fiche</h2>' +
         '<ul><li>La composition du produit et son poids.</li><li>Le prix TTC et le stock disponible.</li><li>Les frais de livraison : 4,90 € en colis suivi, offerts dès 50 € de produits après réduction.</li><li>Le retrait gratuit à l’atelier de Lyon.</li></ul>' +
         '<h2>L’atelier</h2>' +
@@ -255,10 +255,10 @@
       seoMeta: 'Colis suivi en France métropolitaine à 4,90 €, offert dès 50 € de produits après réduction. Retrait gratuit à l’atelier de Lyon.',
       html:
         '<table class="table"><thead><tr><th>Mode</th><th>Tarif TTC</th><th>Précisions</th></tr></thead><tbody>' +
-        '<tr><td>Colis suivi, France métropolitaine</td><td>4,90 €</td><td>Par colis.</td></tr>' +
+        '<tr><td>Colis suivi, France métropolitaine</td><td>4,90 €</td><td>Numéro de suivi fourni.</td></tr>' +
         '<tr><td>Colis suivi, dès 50 € de produits</td><td>Offert</td><td>Le seuil se calcule sur le montant des produits après réduction, frais de livraison exclus.</td></tr>' +
         '<tr><td>Retrait à l’atelier de Lyon</td><td>Gratuit</td><td>Adresse fictive dans cette démonstration.</td></tr></tbody></table>' +
-        '<h2>Délais</h2><p>Délais indicatifs d’exemple : expédition sous 2 jours ouvrés, livraison en 2 à 3 jours ouvrés <em>[délais fictifs à confirmer avec le transporteur]</em>.</p>' +
+        '<h2>Délais</h2><p>Expédition sous 2 jours ouvrés, livraison en 2 à 3 jours ouvrés <em>[délais fictifs, à confirmer avec le transporteur]</em>.</p>' +
         '<h2>Exemple de calcul</h2><p>Un coffret « Maison douce » (39 €) avec le code BIENVENUE10 donne 35,10 € de produits après réduction. Le seuil de 50 € n’est pas atteint : la livraison coûte 4,90 €, soit 40,00 € TTC.</p>' +
         '<p>Livraison limitée à la France métropolitaine. <a href="#/pages/retours">Voir les retours et remboursements</a>.</p>'
     },

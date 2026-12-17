@@ -47,22 +47,22 @@
     return `
 <section class="hero2">${heroImg()}<div class="wrap hero2-in">
   <h1>Bougies et entretien <em>écoresponsables</em></h1>
-  <p class="lead">Composition, poids, livraison et retours : tout est écrit sur la fiche, avant de commander.</p>
+  <p class="lead">Cèdre et figuier pour la pièce, vinaigre blanc pour les surfaces. Composition et livraison affichées avant de commander.</p>
   <div class="cta"><a class="btn btn--light" href="#/collections/bougies">Voir les bougies</a><a class="btn btn--line-light" href="#/collections/entretien">Voir l’entretien</a></div>
 </div></section>
 <div class="promo-band"><div class="wrap"><span>Première commande ? Le code <code>${h(MV.config.promo.code)}</code> retire ${s.promoPercent} % sur vos produits.</span><button class="linkbtn" data-action="copy-code" type="button">Copier le code</button></div></div>
 <div class="wrap"><div class="reassure" aria-label="Nos engagements">
   <a href="#/pages/livraison"><strong>Livraison ${eur(s.shippingRate)}</strong>Offerte dès ${eur(s.freeThreshold)} de produits</a>
   <a href="#/pages/livraison"><strong>Retrait gratuit</strong>À l’atelier de Lyon</a>
-  <a href="#/pages/retours"><strong>Retours expliqués</strong>Démarche et remboursement</a>
+  <a href="#/pages/retours"><strong>Retours</strong>Démarche et remboursement détaillés</a>
   <div><strong>Paiement test</strong>Carte ou PayPal, sans débit réel</div>
 </div></div>
 <section class="section"><div class="wrap">
-  <div class="section-head"><h2>Nos quatre <em>références</em></h2></div>
+  <div class="section-head"><h2>Nos <em>produits</em></h2></div>
   <div class="grid">${MV.products.map(pcard).join('')}</div>
 </div></section>
 <section class="section section--tint"><div class="wrap">
-  <div class="section-head"><h2>Parcourir par <em>collection</em></h2></div>
+  <div class="section-head"><h2>Choisir une <em>collection</em></h2></div>
   <div class="ctiles">
     ${ctile('#/collections/bougies', 'candle', 'Bougies', 'ctile--tall')}
     ${ctile('#/collections/entretien', 'bottle', 'Entretien', '', '50% 22%')}
@@ -70,13 +70,13 @@
   </div>
 </div></section>
 <section class="section promise"><div class="wrap">
-  <h2>Notre promesse : <em>tout écrire en clair.</em></h2>
-  <p>La composition, le poids, les frais de livraison et les conditions de retour figurent sur chaque fiche. Vous savez ce que vous commandez et ce que vous payez.</p>
+  <h2>Tout est affiché <em>avant de payer.</em></h2>
+  <p>Composition, poids, frais de livraison, conditions de retour : chaque fiche donne l’information complète, sans frais ajoutés au paiement.</p>
   <p class="links"><a href="#/produits/bougie-parfumee-cedre-figuier">Voir une fiche</a><a href="#/pages/livraison">Tarifs et délais</a><a href="#/pages/retours">Politique de retours</a></p>
 </div></section>
 <section class="section section--tint"><div class="wrap atelier ${MV.photos.atelier ? 'has-photo' : ''}">${MV.photos.atelier ? art('atelier', 'L’atelier de Maison Verdelune à Lyon (photo d’illustration)', '') : ''}<div class="prose" style="padding-bottom:0">
   <h2>L’<em>atelier</em></h2>
-  <p>Camille Roussel a lancé Maison Verdelune sur les marchés lyonnais et par Instagram. La boutique en ligne prolonge la même idée : des produits dont on lit la composition, une livraison au prix annoncé et un retrait possible à l’atelier.</p>
+  <p>Camille Roussel vend ses bougies et ses produits d’entretien sur les marchés lyonnais et par Instagram. La boutique en ligne reprend ce qu’elle répondait aux clients : ce qu’il y a dedans, ce que coûte la livraison, comment retirer sa commande.</p>
   <a class="btn btn--ghost" href="#/pages/a-propos">Notre histoire</a>
 </div></div></section>`;
   };
@@ -164,7 +164,7 @@ ${crumbs([['Accueil', '#/'], col ? [col.title, '#/collections/' + col.slug] : ['
     ${bundle}
     <details class="acc" open><summary>Description</summary><div>${p.description}</div></details>
     <details class="acc"><summary>Composition</summary><div><p>${h(p.composition)}</p>${p.compositionNote ? `<p class="muted small">${h(p.compositionNote)}</p>` : ''}</div></details>
-    <details class="acc"><summary>Livraison, retrait et retours</summary><div><p>${shipInfo()}</p><p>Délais indicatifs d’exemple : expédition sous 2 jours ouvrés (fictif).</p><p><a href="#/pages/livraison">Livraison et retrait</a> · <a href="#/pages/retours">Retours et remboursements</a></p></div></details>
+    <details class="acc"><summary>Livraison, retrait et retours</summary><div><p>${shipInfo()}</p><p>Expédition sous 2 jours ouvrés (délai fictif d’exemple).</p><p><a href="#/pages/livraison">Livraison et retrait</a> · <a href="#/pages/retours">Retours et remboursements</a></p></div></details>
   </div>
 </div>`;
   };
